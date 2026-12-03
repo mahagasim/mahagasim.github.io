@@ -19,7 +19,7 @@ description: Research in progress, Gateway to Global Aging Data policy reports, 
 <div class="entry">
   <h3>Romania: Long-Term Care In-Kind Benefit Plan (2000–2025)</h3>
   <p><strong>Gasim, M.</strong>, Lee, Y., and Knapp, D. (2025). <em>Gateway Policy Explorer</em>, Gateway to Global Aging Data, University of Southern California.</p>
-  <p class="entry-meta">Published · Lead author · DOI: <a href="https://doi.org/10.25553/gpe.ltc.kb.rou">10.25553/gpe.ltc.kb.rou</a></p>
+  <p class="entry-meta">Published · DOI: <a href="https://doi.org/10.25553/gpe.ltc.kb.rou">10.25553/gpe.ltc.kb.rou</a></p>
 </div>
 
 <div class="entry">
