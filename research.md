@@ -25,7 +25,7 @@ description: Research in progress, Gateway to Global Aging Data policy reports, 
 <div class="entry">
   <h3>Poland: Long-Term Care Cash Benefit Plan (1999–2026)</h3>
   <p>Tang, H., Lee, Y., <strong>Gasim, M.</strong>, and Knapp, D. <em>Gateway to Global Aging Data</em>, University of Southern California.</p>
-  <p class="entry-meta">Under review</p>
+  <p class="entry-meta">Published · DOI: <a href="https://doi.org/10.25553/gpe.ltc.cb.pol">10.25553/gpe.ltc.cb.pol</a></p>
 </div>
 
 ## Research experience
